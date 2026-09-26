@@ -1,4 +1,4 @@
-# Real-Time Oriented Object Detection Transformer in Remote Sensing Images (TGRS 2026)
+# Real-Time Oriented Object Detection Transformer in Remote Sensing Images (TGRS 2026 :fire: ESI Highly Cited Paper)
 
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=wokaikaixinxin/O2-RT-DETR)
